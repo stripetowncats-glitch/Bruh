@@ -1,0 +1,27 @@
+# Oroborus Gem — Mythic abilities for Paper 1.21.11
+# Keep it in the offhand for Serpent's Grace.
+# Hold it in the main hand and right-click for Venom Cloud.
+# Sneak + right-click in the main hand for Ouroboros Coil.
+
+config-version: 3
+
+# Venom Cloud settings
+venom-cloud-radius: 6.0
+venom-cloud-duration-seconds: 5
+venom-cloud-poison-seconds: 30
+venom-cloud-poison-level: 3
+venom-cloud-slowness-seconds: 30
+venom-cloud-slowness-level: 2
+venom-cloud-lifesteal-percent: 50.0
+venom-cloud-cooldown-seconds: 14
+
+# Ouroboros Coil settings
+ouroboros-coil-radius: 4.5
+ouroboros-coil-cooldown-seconds: 26
+# For this many seconds after activation, melee hits apply Poison I for 5 seconds.
+ouroboros-coil-empowerment-seconds: 5
+ouroboros-coil-poison-seconds: 5
+ouroboros-coil-poison-level: 1
+
+# Set false to prevent both active abilities from affecting other players.
+affect-players: true
